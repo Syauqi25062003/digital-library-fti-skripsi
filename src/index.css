@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Menghilangkan celah putih saat scroll mentok */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overscroll-behavior: none; /* Kunci utama untuk menghilangkan bounce */
+  background-color: #f9fafb; /* Warna abu-abu muda bawaan Tailwind */
+}
