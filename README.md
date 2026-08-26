@@ -1,133 +1,108 @@
-# Digital Library - Prototipe Interaktif
+# Digital Library FTI UNSAP
 
-Prototype Digital Library FTI merupakan aplikasi perpustakaan digital berbasis web yang dirancang untuk mendukung pengelolaan dan pencarian Laporan Kerja Praktik (KP) dan Skripsi di lingkungan Fakultas Teknologi Informasi (FTI).
+## Rancang Bangun Sistem Digital Library Berbasis Web Menggunakan Metode Prototyping
 
-Aplikasi ini dibuat sebagai luaran Kerja Praktik (KP) dan berfokus pada perancangan antarmuka (UI/UX) serta simulasi alur sistem menggunakan data dummy, tanpa backend dan database nyata.
+Repository ini berisi source code final Sistem Digital Library berbasis web yang dikembangkan sebagai bagian dari penelitian skripsi pada Fakultas Teknologi Informasi Universitas Sebelas April (FTI UNSAP).
 
-🎯 Tujuan Proyek
+Sistem ini dikembangkan untuk membantu proses pengelolaan, penyimpanan, pencarian, pengajuan, serta pengarsipan dokumen laporan/skripsi secara digital di lingkungan Fakultas Teknologi Informasi Universitas Sebelas April.
 
-Menyediakan prototype sistem perpustakaan digital untuk laporan KP dan Skripsi
+Repository ini dibuat khusus untuk menyimpan source code versi final yang digunakan dalam pelaksanaan penelitian dan sidang skripsi.
 
-Memudahkan mahasiswa dalam mencari referensi laporan terdahulu
+---
 
-Mensimulasikan alur unggah dan review laporan oleh admin prodi
+## Informasi Penelitian
 
-Menjadi media demonstrasi konsep sistem untuk kebutuhan akademik (KP)
+**Judul Skripsi:**
 
-👥 Role Pengguna
+> Rancang Bangun Sistem Digital Library Berbasis Web Menggunakan Metode Prototyping
 
-Aplikasi ini memiliki tiga role utama:
+**Objek Penelitian:**
 
-Role	Deskripsi
-Mahasiswa	Mengunggah laporan KP/Skripsi, melihat status unggahan, dan mengakses dokumen yang telah diterima
-Admin IF	Melakukan review laporan dari Program Studi Informatika
-Admin SI	Melakukan review laporan dari Program Studi Sistem Informndasi
-🔁 Alur Sistem (Simulasi)
-👤 Mahasiswa
+> Fakultas Teknologi Informasi Universitas Sebelas April (FTI UNSAP)
 
-Login ke sistem (dummy)
+**Jenis Aplikasi:**
 
-Mengunggah laporan KP atau Skripsi
+> Web Application
 
-Laporan berstatus Pending
+**Metode Pengembangan:**
 
-Melihat status laporan: Pending / Diterima / Ditolak
+> Prototyping
 
-Jika ditolak, mahasiswa dapat mengunggah ulang laporan
+---
 
-🛠️ Admin Prodi (IF / SI)
+## Teknologi yang Digunakan
 
-Melihat daftar laporan sesuai prodi
+### Frontend
 
-Preview dokumen PDF
+Frontend dikembangkan menggunakan:
 
-Memberikan keputusan:
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- Axios
+- React Router
+- React PDF
+- PDF.js
+- Framer Motion
+- Recharts
+- Lucide React
+- React Icons
 
-Diterima → tampil di repository
+### Backend
 
-Ditolak → disertai alasan penolakan
+Backend dikembangkan menggunakan:
 
-⚠️ Seluruh alur di atas bersifat simulasi frontend menggunakan data dummy.
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JSON Web Token (JWT)
+- bcrypt
+- Multer
+- Nodemailer
+- PDF Parse
 
-🧩 Fitur Utama
 
-🔍 Pencarian dokumen berdasarkan judul, penulis, dan kata kunci
+## Struktur Repository
 
-🗂️ Filter berdasarkan prodi dan tahun
+Struktur utama repository adalah sebagai berikut:
 
-📄 Preview dokumen PDF (PDF.js)
-
-⬆️ Upload laporan (dummy)
-
-📊 Dashboard Admin & Mahasiswa
-
-👥 Manajemen role pengguna (dummy)
-
-🛠️ Teknologi yang Digunakan
-
-Frontend: React.js
-
-Build Tool: Vite
-
-Styling: Tailwind CSS
-
-State Management: React Context (Auth)
-
-PDF Preview: PDF.js
-
-Data: Dummy Data (tanpa backend)
-
-📁 Struktur Folder Utama
-digital-library/
-├── public/
-├── src/
+```text
+digital-library-fti-skripsi/
+│
+├── Server/                         # Backend
+│   ├── script/                    # Script pendukung
+│   ├── src/                       # Source code backend
+│   │   ├── assets/
+│   │   ├── config/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── utils/
+│   ├── package.json
+│   ├── package-lock.json
+│   └── reset-password.js
+│
+├── src/                           # Frontend
+│   ├── api/
+│   ├── assets/
 │   ├── components/
-│   ├── pages/
-│   ├── layouts/
 │   ├── constants/
 │   ├── context/
-│   └── assets/
+│   ├── layouts/
+│   ├── lib/
+│   ├── pages/
+│   └── utils/
+│
+├── public/                        # Aset publik frontend
+│
+├── .gitignore
+├── index.html
 ├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
 ├── vite.config.js
 └── README.md
-▶️ Cara Menjalankan Project
-1. Clone Repository
-git clone https://github.com/Syauqi25062003/digital-library-fti.git
-cd digital-library-fti
-2. Install Dependencies
-npm install
-3. Jalankan Aplikasi
-npm run dev
-
-Aplikasi akan berjalan di browser pada:
-
-http://localhost:5173
-📌 Catatan Penting
-
-Proyek ini hanya prototype frontend
-
-Tidak terhubung ke backend atau database
-
-Seluruh data bersifat dummy
-
-Digunakan untuk kebutuhan Kerja Praktik (KP) dan pembelajaran
-
-✔ Prototype frontend selesai ✔ Alur utama sistem tersedia ✔ Siap untuk demonstrasi & laporan KP
-
-👨‍🎓 Kontributor
-
-Kelompok 1
-220660121001 - M Reksa Aji Winangun
-220660121022 - Syauqi Zainun Nauval
-220660121033 - Rifan Warosy Sirojudin
-220660121036 - Muhammad Fajar Lutfiana
-220660121054 - Virzan Pasa Nugraha
-220660121066 - Siti Rachmania Putri
-
-Program Studi: Fakultas Teknologi Informasi
-
-Kegiatan: Kerja Praktik (KP)
-
-📄 Lisensi
-
-Proyek ini dibuat untuk keperluan akademik dan pembelajaran.
